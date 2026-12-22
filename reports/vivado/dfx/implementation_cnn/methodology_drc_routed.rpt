@@ -1,0 +1,100 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Thu Dec 17 10:12:35 2026
+| Command      : report_methodology -file IMU_UART_wrapper_methodology_drc_routed.rpt -pb IMU_UART_wrapper_methodology_drc_routed.pb -rpx IMU_UART_wrapper_methodology_drc_routed.rpx
+| Design       : IMU_UART_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 13
++-----------+----------+--------------------------------+--------+
+| Rule      | Severity | Description                    | Checks |
++-----------+----------+--------------------------------+--------+
+| TIMING-20 | Warning  | Non-clocked latch              | 12     |
+| LATCH-1   | Advisory | Existing latches in the design | 1      |
++-----------+----------+--------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-20#1 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/MOSI_reg cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/MOSI_reg/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#2 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/SCLK_reg cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/SCLK_reg/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#3 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/cs_reg cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/cs_reg/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#4 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/data1_reg[0] cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/data1_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#5 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/data1_reg[1] cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/data1_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#6 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/data1_reg[2] cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/data1_reg[2]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#7 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/data1_reg[3] cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/data1_reg[3]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#8 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/data1_reg[4] cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/data1_reg[4]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#9 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/data1_reg[5] cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/data1_reg[5]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#10 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/data1_reg[6] cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/data1_reg[6]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#11 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/data1_reg[7] cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/data1_reg[7]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#12 Warning
+Non-clocked latch  
+The latch IMU_UART_i/CTRL_0/U0/data_ready_reg cannot be properly analyzed as its control pin IMU_UART_i/CTRL_0/U0/data_ready_reg/G is not reached by a timing clock
+Related violations: <none>
+
+LATCH-1#1 Advisory
+Existing latches in the design  
+There are 12 latches found in the design. Inferred latches are often the result of HDL coding mistakes, such as incomplete if or case statements.
+Related violations: <none>
+
+

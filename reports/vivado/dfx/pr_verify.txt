@@ -1,0 +1,25 @@
+Command: pr_verify -full_check -initial <project>/vivado/dfx/project/CNN_SNN_IMU.runs/impl_1/IMU_UART_wrapper_routed.dcp -additional <project>/vivado/dfx/project/CNN_SNN_IMU.runs/child_0_impl_1/IMU_UART_wrapper_routed.dcp -file child_0_impl_1_pr_verify.log
+Thu Dec 17 10:12:59 2026
+
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Constraints 18-13354] HDPRVerify-43: DCP <project>/vivado/dfx/project/CNN_SNN_IMU.runs/impl_1/IMU_UART_wrapper_routed.dcp has unlocked static portion, example: net " doutb[2] ", node " BRAM_INT_INTERFACE_L_X36Y120/INT_INTERFACE_LOGIC_OUTS_L1 "
+INFO: [Constraints 18-1020] PR Verify Summary:
+DCP1: <project>/vivado/dfx/project/CNN_SNN_IMU.runs/impl_1/IMU_UART_wrapper_routed.dcp
+  Number of reconfigurable modules compared = 1
+  Number of partition pins compared         = 119
+  Number of static tiles compared           = 11814
+  Number of static sites compared           = 2201
+  Number of static cells compared           = 14265
+  Number of static routed nodes compared    = 149583
+  Number of static routed pips compared     = 138765
+
+DCP2: <project>/vivado/dfx/project/CNN_SNN_IMU.runs/child_0_impl_1/IMU_UART_wrapper_routed.dcp
+  Number of reconfigurable modules compared = 1
+  Number of partition pins compared         = 119
+  Number of static tiles compared           = 11814
+  Number of static sites compared           = 2201
+  Number of static cells compared           = 14265
+  Number of static routed nodes compared    = 149583
+  Number of static routed pips compared     = 138765
+INFO: [Constraints 18-13351] HDPRVerify-38 : Following dcps passed to pr_verify have unlocked static:  <project>/vivado/dfx/project/CNN_SNN_IMU.runs/impl_1/IMU_UART_wrapper_routed.dcp
+INFO: [Vivado 12-3253] PR_VERIFY: check points <project>/vivado/dfx/project/CNN_SNN_IMU.runs/impl_1/IMU_UART_wrapper_routed.dcp and <project>/vivado/dfx/project/CNN_SNN_IMU.runs/child_0_impl_1/IMU_UART_wrapper_routed.dcp are compatible

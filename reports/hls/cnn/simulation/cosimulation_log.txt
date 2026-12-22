@@ -1,0 +1,440 @@
+  **** HLS Build v2026.1 6493734
+INFO: [HLS 200-2005] Using work_dir <project>/hls/cnn/build/par2 
+INFO: [HLS 200-2006] Changing directory to <project>/hls/cnn/build
+INFO: [HLS 200-2176] Writing Vitis IDE component file <project>/hls/cnn/build/par2/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component '<project>/hls/cnn/build/par2'.
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-2174] Applying component config ini file ../hls_par2.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=cnn.cpp' from ../hls_par2.cfg(7)
+INFO: [HLS 200-10] Adding design file '<project>/hls/cnn/cnn.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=cnn.h' from ../hls_par2.cfg(10)
+INFO: [HLS 200-10] Adding design file '<project>/hls/cnn/cnn.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.cflags=-DPAR_IN=2' from ../hls_par2.cfg(8)
+INFO: [HLS 200-1465] Applying config ini 'tb.file=cnn_tb.cpp' from ../hls_par2.cfg(11)
+INFO: [HLS 200-10] Adding test bench file '<project>/hls/cnn/cnn_tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.cflags=-DPAR_IN=2' from ../hls_par2.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'syn.top=cnn_top' from ../hls_par2.cfg(6)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from ../hls_par2.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2026.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+WARNING: [HLS 200-2149] The 'flow_target' option is deprecated and will be removed in a future release. For 'vivado' value you may simply remove the option for equivalent behavior.
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg400-1' from ../hls_par2.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from ../hls_par2.cfg(5)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'cosim.argv=2' from ../hls_par2.cfg(16)
+INFO: [HLS 200-1465] Applying config ini 'csim.clean=1' from ../hls_par2.cfg(14)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from ../hls_par2.cfg(12)
+INFO: [HLS 200-2176] Writing Vitis IDE component file <project>/hls/cnn/build/par2/vitis-comp.json
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "C:/AMDDesignTools/2026.1/Vitis/win64/tools/clang-16/bin/clang++"
+   Compiling apatb_cnn_top.cpp
+   Compiling cnn.cpp_pre.cpp
+   Compiling cnn_tb.cpp_pre.cpp
+   Compiling apatb_cnn_top_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+raw: 2 tests, 0 mismatches, 2 correct
+fir: 2 tests, 0 mismatches, 2 correct
+iir: 2 tests, 0 mismatches, 2 correct
+PASS
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+find not read role field
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+
+<project>\hls\cnn\build\par2\hls\sim\verilog>set PATH= 
+
+<project>\hls\cnn\build\par2\hls\sim\verilog>call C:/AMDDesignTools/2026.1/Vivado/bin/xelab xil_defaultlib.apatb_cnn_top_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj cnn_top.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm  -L floating_point_v7_1_22 -L floating_point_v7_0_27 --lib "ieee_proposed=./ieee_proposed" -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./cnn_top_subsystem  -s cnn_top  
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_cnn_top_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj cnn_top.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_1_22 -L floating_point_v7_0_27 --lib ieee_proposed=./ieee_proposed -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./cnn_top_subsystem -s cnn_top 
+Multi-threading is on. Using 10 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_cnn_top_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_a0_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_a0_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_a1_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_a1_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_a2_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_a2_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_a3_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_a3_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_cnn_top_Pipeline_classes_channels_steps.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_cnn_top_Pipeline_classes_channels_steps
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_cnn_top_Pipeline_copy_o_copy_i_copy_k.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_cnn_top_Pipeline_copy_o_copy_i_copy_k
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_cnn_top_Pipeline_copy_o_copy_i_copy_k4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_cnn_top_Pipeline_copy_o_copy_i_copy_k4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_cnn_top_Pipeline_copy_o_copy_i_copy_k5.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_cnn_top_Pipeline_copy_o_copy_i_copy_k5
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_cnn_top_Pipeline_load_ch_load_t.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_cnn_top_Pipeline_load_ch_load_t
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_control_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_control_s_axi
+INFO: [VRFC 10-311] analyzing module cnn_top_control_s_axi_ram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_conv_pool_16_32_104_Pipeline_out_ch_time_group.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_conv_pool_16_32_104_Pipeline_out_ch_time_group
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_conv_pool_16_32_104_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_conv_pool_16_32_104_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_conv_pool_32_32_26_Pipeline_out_ch_time_group.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_conv_pool_32_32_26_Pipeline_out_ch_time_group
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_conv_pool_32_32_26_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_conv_pool_32_32_26_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_conv_pool_6_16_416_Pipeline_out_ch_time_group.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_conv_pool_6_16_416_Pipeline_out_ch_time_group
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_conv_pool_6_16_416_s.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_conv_pool_6_16_416_s
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_lw1_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_lw1_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_lw2_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_lw2_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_lw3_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_lw3_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mac_muladd_16s_15ns_31s_32_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_15ns_31s_32_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mac_muladd_16s_15ns_32s_33_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_15ns_32s_33_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mac_muladd_16s_15ns_33s_48_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_15ns_33s_48_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_15ns_33s_48_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mac_muladd_16s_15ns_48s_48_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_15ns_48s_48_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_15ns_48s_48_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mac_muladd_16s_16s_32s_33_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_16s_32s_33_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_16s_32s_33_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mac_muladd_16s_16s_33s_33_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_16s_33s_33_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_16s_33s_33_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mac_muladd_16s_16s_33s_48_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_16s_33s_48_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_16s_16s_33s_48_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mac_muladd_4ns_3ns_4ns_7_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_4ns_3ns_4ns_7_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_4ns_3ns_4ns_7_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mac_muladd_6ns_2ns_6ns_8_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_6ns_2ns_6ns_8_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_top_mac_muladd_6ns_2ns_6ns_8_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mul_16s_15ns_31_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mul_16s_15ns_31_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mul_16s_16s_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mul_16s_16s_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mul_2ns_7ns_8_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mul_2ns_7ns_8_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_mul_4ns_5ns_7_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_mul_4ns_5ns_7_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_sparsemux_17_3_15_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_sparsemux_17_3_15_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_sparsemux_17_3_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top_sparsemux_17_3_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/file_agent/file_agent_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/axivip/axi_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/axivip/axi_if.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_subsystem/cnn_top_subsystem_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/svtb/misc_interface.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "<project>/hls/cnn/build/par2/hls/sim/verilog/svtb/sv_module_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sv_module_top
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'd0' [<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_control_s_axi.v:485]
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'd0' [<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_control_s_axi.v:507]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'd0' [<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_control_s_axi.v:529]
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'd0' [<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_control_s_axi.v:551]
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'd0' [<project>/hls/cnn/build/par2/hls/sim/verilog/cnn_top_control_s_axi.v:573]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_sv_module_top_sv
+Compiling package uvm.uvm_pkg
+Compiling package std.std
+Compiling package xil_defaultlib.axi_pkg
+Compiling package xil_defaultlib.cnn_top_subsystem_pkg
+Compiling package xil_defaultlib.file_agent_pkg
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.cnn_top_a0_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.cnn_top_a1_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.cnn_top_a2_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.cnn_top_a3_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.cnn_top_lw1_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.cnn_top_lw2_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.cnn_top_lw3_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.cnn_top_flow_control_loop_pipe_s...
+Compiling module xil_defaultlib.cnn_top_cnn_top_Pipeline_copy_o_...
+Compiling module xil_defaultlib.cnn_top_cnn_top_Pipeline_copy_o_...
+Compiling module xil_defaultlib.cnn_top_cnn_top_Pipeline_copy_o_...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_6ns_2ns_6ns_8...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_6ns_2ns_6ns_8...
+Compiling module xil_defaultlib.cnn_top_cnn_top_Pipeline_load_ch...
+Compiling module xil_defaultlib.cnn_top_mul_2ns_7ns_8_1_1(NUM_ST...
+Compiling module xil_defaultlib.cnn_top_sparsemux_17_3_16_1_1(di...
+Compiling module xil_defaultlib.cnn_top_mul_16s_16s_32_1_1(NUM_S...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_16s_32s_3...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_16s_32s_3...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_16s_33s_3...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_16s_33s_3...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_16s_33s_4...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_16s_33s_4...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_4ns_3ns_4ns_7...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_4ns_3ns_4ns_7...
+Compiling module xil_defaultlib.cnn_top_conv_pool_6_16_416_Pipel...
+Compiling module xil_defaultlib.cnn_top_conv_pool_6_16_416_s
+Compiling module xil_defaultlib.cnn_top_mul_4ns_5ns_7_1_1(NUM_ST...
+Compiling module xil_defaultlib.cnn_top_sparsemux_17_3_15_1_1(di...
+Compiling module xil_defaultlib.cnn_top_mul_16s_15ns_31_1_1(NUM_...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_15ns_31s_...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_15ns_31s_...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_15ns_32s_...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_15ns_32s_...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_15ns_33s_...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_15ns_33s_...
+Compiling module xil_defaultlib.cnn_top_conv_pool_16_32_104_Pipe...
+Compiling module xil_defaultlib.cnn_top_conv_pool_16_32_104_s
+Compiling module xil_defaultlib.cnn_top_conv_pool_32_32_26_Pipel...
+Compiling module xil_defaultlib.cnn_top_conv_pool_32_32_26_s
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_15ns_48s_...
+Compiling module xil_defaultlib.cnn_top_mac_muladd_16s_15ns_48s_...
+Compiling module xil_defaultlib.cnn_top_cnn_top_Pipeline_classes...
+Compiling module xil_defaultlib.cnn_top_control_s_axi_ram(MEM_TY...
+Compiling module xil_defaultlib.cnn_top_control_s_axi_ram(MEM_TY...
+Compiling module xil_defaultlib.cnn_top_control_s_axi_ram(MEM_TY...
+Compiling module xil_defaultlib.cnn_top_control_s_axi_ram(WIDTH=...
+Compiling module xil_defaultlib.cnn_top_control_s_axi_ram(MEM_TY...
+Compiling module xil_defaultlib.cnn_top_control_s_axi_ram(MEM_TY...
+Compiling module xil_defaultlib.cnn_top_control_s_axi_ram(MEM_TY...
+Compiling module xil_defaultlib.cnn_top_control_s_axi_ram(MEM_TY...
+Compiling module xil_defaultlib.cnn_top_control_s_axi_ram(MEM_TY...
+Compiling module xil_defaultlib.cnn_top_control_s_axi
+Compiling module xil_defaultlib.cnn_top
+Compiling module xil_defaultlib.misc_interface_default
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=15,STRB_WIDTH=...
+Compiling module xil_defaultlib.sv_module_top
+Compiling module xil_defaultlib.nodf_module_intf_default
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_cnn_top_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot cnn_top
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Tue Dec  8 13:23:02 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/cnn_top/xsim_script.tcl
+# xsim {cnn_top} -testplusarg UVM_VERBOSITY=UVM_NONE -testplusarg UVM_TESTNAME=cnn_top_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -autoloadwcfg -tclbatch {cnn_top.tcl}
+Time resolution is 1 ps
+source cnn_top.tcl
+## run all
+UVM_INFO C:/AMDDesignTools/2026.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:/AMDDesignTools/2026.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO C:/AMDDesignTools/2026.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+------------------------------------------------------------------------------------
+Name                         Type                              Size  Value          
+------------------------------------------------------------------------------------
+uvm_test_top                 cnn_top_test_lib                  -     @364           
+  top_env                    cnn_top_env                       -     @375           
+    axi_lite_control         uvm_env                           -     @396           
+      item_rtr_port          uvm_analysis_port                 -     @415           
+      item_wtr_port          uvm_analysis_port                 -     @405           
+      master                 uvm_agent                         -     @788           
+        ardrv                uvm_driver #(REQ,RSP)             -     @1463          
+          item_read_imp      uvm_analysis_port                 -     @1492          
+          rsp_port           uvm_analysis_port                 -     @1482          
+          seq_item_port      uvm_seq_item_pull_port            -     @1472          
+          m_num_sent         integral                          32    'h0            
+        arsqr                axi_sequencer                     -     @1502          
+          rsp_export         uvm_analysis_export               -     @1511          
+          seq_item_export    uvm_seq_item_pull_imp             -     @1629          
+          arbitration_queue  array                             0     -              
+          lock_queue         array                             0     -              
+          num_last_reqs      integral                          32    'd1            
+          num_last_rsps      integral                          32    'd1            
+        awdrv                uvm_driver #(REQ,RSP)             -     @935           
+          item_read_imp      uvm_analysis_port                 -     @964           
+          rsp_port           uvm_analysis_port                 -     @954           
+          seq_item_port      uvm_seq_item_pull_port            -     @944           
+          m_num_sent         integral                          32    'h0            
+        awsqr                axi_sequencer                     -     @974           
+          rsp_export         uvm_analysis_export               -     @983           
+          seq_item_export    uvm_seq_item_pull_imp             -     @1101          
+          arbitration_queue  array                             0     -              
+          lock_queue         array                             0     -              
+          num_last_reqs      integral                          32    'd1            
+          num_last_rsps      integral                          32    'd1            
+        bdrv                 uvm_driver #(REQ,RSP)             -     @1287          
+          item_read_imp      uvm_analysis_port                 -     @1316          
+          rsp_port           uvm_analysis_port                 -     @1306          
+          seq_item_port      uvm_seq_item_pull_port            -     @1296          
+          m_num_sent         integral                          32    'h0            
+        bsqr                 axi_sequencer                     -     @1326          
+          rsp_export         uvm_analysis_export               -     @1335          
+          seq_item_export    uvm_seq_item_pull_imp             -     @1453          
+          arbitration_queue  array                             0     -              
+          lock_queue         array                             0     -              
+          num_last_reqs      integral                          32    'd1            
+          num_last_rsps      integral                          32    'd1            
+        rdrv                 uvm_driver #(REQ,RSP)             -     @1639          
+          item_read_imp      uvm_analysis_port                 -     @1668          
+          rsp_port           uvm_analysis_port                 -     @1658          
+          seq_item_port      uvm_seq_item_pull_port            -     @1648          
+          m_num_sent         integral                          32    'h0            
+        rsqr                 axi_sequencer                     -     @1678          
+          rsp_export         uvm_analysis_export               -     @1687          
+          seq_item_export    uvm_seq_item_pull_imp             -     @1805          
+          arbitration_queue  array                             0     -              
+          lock_queue         array                             0     -              
+          num_last_reqs      integral                          32    'd1            
+          num_last_rsps      integral                          32    'd1            
+        wdrv                 uvm_driver #(REQ,RSP)             -     @1111          
+          item_read_imp      uvm_analysis_port                 -     @1140          
+          rsp_port           uvm_analysis_port                 -     @1130          
+          seq_item_port      uvm_seq_item_pull_port            -     @1120          
+          m_num_sent         integral                          32    'h0            
+        wsqr                 axi_sequencer                     -     @1150          
+          rsp_export         uvm_analysis_export               -     @1159          
+          seq_item_export    uvm_seq_item_pull_imp             -     @1277          
+          arbitration_queue  array                             0     -              
+          lock_queue         array                             0     -              
+          num_last_reqs      integral                          32    'd1            
+          num_last_rsps      integral                          32    'd1            
+      monitor                uvm_monitor                       -     @610           
+        item_ar2r_port       uvm_analysis_port                 -     @679           
+        item_ar_port         uvm_analysis_port                 -     @649           
+        item_aw2b_port       uvm_analysis_port                 -     @669           
+        item_aw_port         uvm_analysis_port                 -     @619           
+        item_b_port          uvm_analysis_port                 -     @639           
+        item_r_port          uvm_analysis_port                 -     @659           
+        item_w_port          uvm_analysis_port                 -     @629           
+        checks_enable        integral                          1     'h1            
+        coverage_enable      integral                          1     'h1            
+      state                  axi_state                         -     @689           
+        ar2r_imp             uvm_analysis_imp_ar2r             -     @758           
+        ar_imp               uvm_analysis_imp_ar               -     @728           
+        aw2b_imp             uvm_analysis_imp_aw2b             -     @748           
+        aw_imp               uvm_analysis_imp_aw               -     @698           
+        b_imp                uvm_analysis_imp_b                -     @718           
+        item_rtr_port        uvm_analysis_port                 -     @778           
+        item_wtr_port        uvm_analysis_port                 -     @768           
+        r_imp                uvm_analysis_imp_r                -     @738           
+        w_imp                uvm_analysis_imp_w                -     @708           
+        avg_rate             integral                          32    'h0            
+        exp_rate             integral                          32    'h0            
+        win_size             integral                          32    'h0            
+        bqnum_for_slaseq     integral                          32    'h0            
+        rq_from_model_num    integral                          32    'h0            
+      vsqr                   axi_virtual_sequencer             -     @797           
+        rsp_export           uvm_analysis_export               -     @806           
+        seq_item_export      uvm_seq_item_pull_imp             -     @924           
+        arbitration_queue    array                             0     -              
+        lock_queue           array                             0     -              
+        num_last_reqs        integral                          32    'd1            
+        num_last_rsps        integral                          32    'd1            
+      cfg                    axi_cfg                           -     @390           
+        has_checker          integral                          1     'h1            
+        has_coverage         integral                          1     'h1            
+        id_num               integral                          32    'h1            
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW
+        drv_type             drv_type_enum                     32    MASTER         
+        write_latency_mode   latency_mode_enum                 32    CHANNEL_FIRST  
+        read_latency_mode    latency_mode_enum                 32    CHANNEL_FIRST  
+        clatency             axi_latency                       -     @391           
+          wr_latency         integral                          32    'h0            
+          rd_latency         integral                          32    'h0            
+    cnn_top_virtual_sqr      cnn_top_virtual_sequencer         -     @467           
+      rsp_export             uvm_analysis_export               -     @476           
+      seq_item_export        uvm_seq_item_pull_imp             -     @594           
+      arbitration_queue      array                             0     -              
+      lock_queue             array                             0     -              
+      num_last_reqs          integral                          32    'd1            
+      num_last_rsps          integral                          32    'd1            
+    refm                     cnn_top_reference_model           -     @425           
+      trans_num_idx          integral                          32    'h0            
+    subsys_mon               cnn_top_subsystem_monitor         -     @438           
+      control_rtr_imp        uvm_analysis_imp_axi_rtr_control  -     @457           
+      control_wtr_imp        uvm_analysis_imp_axi_wtr_control  -     @447           
+      scbd                   cnn_top_scoreboard                -     @1892          
+        refm                 cnn_top_reference_model           -     @425           
+          trans_num_idx      integral                          32    'h0            
+    refm                     cnn_top_reference_model           -     @425           
+    cnn_top_virtual_sqr      cnn_top_virtual_sequencer         -     @467           
+    cnn_top_cfg              cnn_top_config                    -     @389           
+      control_cfg            axi_cfg                           -     @390           
+        has_checker          integral                          1     'h1            
+        has_coverage         integral                          1     'h1            
+        id_num               integral                          32    'h1            
+        reset_level          reset_level_enum                  32    RESET_LEVEL_LOW
+        drv_type             drv_type_enum                     32    MASTER         
+        write_latency_mode   latency_mode_enum                 32    CHANNEL_FIRST  
+        read_latency_mode    latency_mode_enum                 32    CHANNEL_FIRST  
+        clatency             axi_latency                       -     @391           
+          wr_latency         integral                          32    'h0            
+          rd_latency         integral                          32    'h0            
+      check_ena              integral                          32    'h0            
+      cover_ena              integral                          32    'h0            
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/AMDDesignTools/2026.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 6 [0.00%] @ "125000"
+// RTL Simulation : 1 / 6 [100.00%] @ "811135000"
+// RTL Simulation : 2 / 6 [100.00%] @ "1472825000"
+// RTL Simulation : 3 / 6 [100.00%] @ "2274405000"
+// RTL Simulation : 4 / 6 [100.00%] @ "2935075000"
+// RTL Simulation : 5 / 6 [100.00%] @ "3735725000"
+// RTL Simulation : 6 / 6 [100.00%] @ "4396575000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 4397005 ns : File "C:/AMDDesignTools/2026.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:00:28 . Memory (MB): peak = 238.348 ; gain = 0.000
+## quit
+INFO: xsimkernel Simulation Memory Usage: 296856 KB (Peak: 296856 KB), Simulation CPU Usage: 27561 ms
+INFO: [Common 17-206] Exiting xsim at Tue Dec  8 13:23:34 2026...
+INFO: [COSIM 212-316] Starting C post checking ...
+raw: 2 tests, 0 mismatches, 2 correct
+fir: 2 tests, 0 mismatches, 2 correct
+iir: 2 tests, 0 mismatches, 2 correct
+PASS
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 6 seconds. Total elapsed time: 139.967 seconds; peak allocated memory: 245.750 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 2m 25s

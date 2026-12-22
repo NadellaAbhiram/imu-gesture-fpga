@@ -1,0 +1,136 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Thu Dec 17 09:20:53 2026
+| Command      : report_drc -file IMU_UART_wrapper_drc_opted.rpt -pb IMU_UART_wrapper_drc_opted.pb -rpx IMU_UART_wrapper_drc_opted.rpx
+| Design       : IMU_UART_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 20
++--------+----------+------------------------+--------+
+| Rule   | Severity | Description            | Checks |
++--------+----------+------------------------+--------+
+| DPIP-1 | Warning  | Input pipelining       | 16     |
+| DPOP-2 | Warning  | MREG Output pipelining | 4      |
++--------+----------+------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+DPIP-1#1 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_cnn_top_Pipeline_classes_channels_steps_fu_704/mac_muladd_16s_15ns_48s_48_4_1_U380/cnn_top_mac_muladd_16s_15ns_48s_48_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_cnn_top_Pipeline_classes_channels_steps_fu_704/mac_muladd_16s_15ns_48s_48_4_1_U380/cnn_top_mac_muladd_16s_15ns_48s_48_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_31s_32_4_1_U191/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_31s_32_4_1_U191/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#3 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_31s_32_4_1_U192/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_31s_32_4_1_U192/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#4 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_31s_32_4_1_U194/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_31s_32_4_1_U194/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#5 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_32s_33_4_1_U193/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_32s_33_4_1_U193/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#6 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_32s_33_4_1_U195/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_32s_33_4_1_U195/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#7 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_32s_33_4_1_U196/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_32s_33_4_1_U196/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#8 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_33s_48_4_1_U197/cnn_top_mac_muladd_16s_15ns_33s_48_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_15ns_33s_48_4_1_U197/cnn_top_mac_muladd_16s_15ns_33s_48_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#9 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_31s_32_4_1_U312/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_31s_32_4_1_U312/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#10 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_31s_32_4_1_U313/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_31s_32_4_1_U313/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#11 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_31s_32_4_1_U314/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_31s_32_4_1_U314/cnn_top_mac_muladd_16s_15ns_31s_32_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#12 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_32s_33_4_1_U315/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_32s_33_4_1_U315/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#13 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_32s_33_4_1_U316/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_32s_33_4_1_U316/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#14 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_32s_33_4_1_U317/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_32s_33_4_1_U317/cnn_top_mac_muladd_16s_15ns_32s_33_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#15 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_33s_48_4_1_U318/cnn_top_mac_muladd_16s_15ns_33s_48_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mac_muladd_16s_15ns_33s_48_4_1_U318/cnn_top_mac_muladd_16s_15ns_33s_48_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#16 Warning
+Input pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_6_16_416_s_fu_571/grp_conv_pool_6_16_416_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_16s_33s_48_4_1_U73/cnn_top_mac_muladd_16s_16s_33s_48_4_1_DSP48_0_U/p_reg_reg input IMU_UART_i/cnn_top_0/U0/grp_conv_pool_6_16_416_s_fu_571/grp_conv_pool_6_16_416_Pipeline_out_ch_time_group_fu_126/mac_muladd_16s_16s_33s_48_4_1_U73/cnn_top_mac_muladd_16s_16s_33s_48_4_1_DSP48_0_U/p_reg_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mul_ln39_24_reg_3597_reg multiplier stage IMU_UART_i/cnn_top_0/U0/grp_conv_pool_16_32_104_s_fu_621/grp_conv_pool_16_32_104_Pipeline_out_ch_time_group_fu_126/mul_ln39_24_reg_3597_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#2 Warning
+MREG Output pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mul_ln39_11_reg_3217_reg multiplier stage IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mul_ln39_11_reg_3217_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#3 Warning
+MREG Output pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mul_ln39_15_reg_3242_reg multiplier stage IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mul_ln39_15_reg_3242_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#4 Warning
+MREG Output pipelining  
+DSP IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mul_ln39_reg_3212_reg multiplier stage IMU_UART_i/cnn_top_0/U0/grp_conv_pool_32_32_26_s_fu_670/grp_conv_pool_32_32_26_Pipeline_out_ch_time_group_fu_96/mul_ln39_reg_3212_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+

@@ -22,6 +22,7 @@ idle, circle, square, triangle or stroke.
 | `pc/` | Viewer on the computer |
 | `training/` | Recordings, training and export code, trained weights |
 | `tools/` | Turns the DFX partial bitstreams into C headers |
+| `reports/` | Vivado and HLS reports: synthesis, implementation, DRC, timing, power, simulation |
 | `tests/` | Check that the filters on the board give the same numbers as Python |
 
 ## You need

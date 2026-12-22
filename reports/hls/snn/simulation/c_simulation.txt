@@ -1,0 +1,10 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../../snn_tb.cpp in debug mode
+   Compiling ../../../../../snn.cpp in debug mode
+   Generating csim.exe
+raw: 114 tests, 0 mismatches, 111 correct
+fir: 114 tests, 0 mismatches, 111 correct
+iir: 114 tests, 0 mismatches, 111 correct
+PASS
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************
