@@ -1,0 +1,16 @@
+# Vivado, Vitis and HLS output that is made again from the sources
+vivado/*/project/*.cache/
+vivado/*/project/*.gen/
+vivado/*/project/*.runs/
+vivado/*/project/*.hw/
+vivado/*/project/*.ip_user_files/
+vivado/*/project/*.sim/
+vivado/*/project/.Xil/
+vitis/
+hls/*/work/
+*.log
+*.jou
+*.str
+.Xil/
+__pycache__/
+tools/*.bin
