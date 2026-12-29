@@ -23,14 +23,16 @@ idle, circle, square, triangle or stroke.
 | `training/` | Recordings, training and export code, trained weights |
 | `tools/` | Turns the DFX partial bitstreams into C headers |
 | `reports/` | Vivado and HLS reports: synthesis, implementation, DRC, timing, power, simulation |
-| `tests/` | Check that the filters on the board give the same numbers as Python |
+| `analysis/` | Scripts that make the comparison tables: six configurations, filters, robustness, SNN encoding |
+| `results/` | Output of those scripts and the board test on 50 new drawings |
+| `tests/` | Filter check (board against Python; `board_log.txt` is the report's `board_filter_test_log.txt`) and fault tests on the board |
 
 ## You need
 
 - PYNQ-Z2 and a micro-USB cable
 - LSM6DSO32 IMU on SPI: CS = W14, MISO = Y14, MOSI = T11, SCLK = T10
 - AMD Vivado and Vitis 2026.1 (other versions are not tested)
-- Python 3 (training also needs PyTorch, NumPy and SciPy)
+- Python 3 (training and analysis also need PyTorch, NumPy, SciPy and Matplotlib)
 
 ## Quick start: run the live board
 
@@ -90,6 +92,11 @@ In `hls/cnn`:
 
 In `hls/snn` the same with `hls_par4.cfg`. Unpack the `.zip` that appears in `work/` into `ip/`.
 
+To simulate against the test vectors in `data/` (made by step 2, all 114 validation recordings per filter):
+
+    vitis-run --mode hls --csim --config hls_par2.cfg --work_dir work
+    vitis-run --mode hls --cosim --config hls_par2.cfg --work_dir work
+
 ### 4. Vivado
 
 Open the `.xpr` in `vivado/<design>/project/`, then **Generate Bitstream**, then **File > Export > Export
@@ -114,6 +121,15 @@ every change to the DFX hardware run, from the repository root, and then build t
 
     vivado -mode batch -source tools/make_dfx_bins.tcl
     python tools/make_dfx_headers.py
+
+## Reproduce the comparison
+
+    python analysis/evaluate_six.py
+    python analysis/filter_analysis.py
+    python analysis/robustness_tests.py
+    python analysis/snn_tradeoff.py
+
+See `analysis/README.md` for what each one makes.
 
 ## Recording your own drawings
 

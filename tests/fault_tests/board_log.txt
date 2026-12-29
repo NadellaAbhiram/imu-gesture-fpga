@@ -1,0 +1,11 @@
+RB,net=SNN,test=baseline,cases=50,bad=0
+RB,net=SNN,test=reset_while_running,cases=50,not_idle_after_reset=0,bad_after_reset=50,still_bad_after_rewriting_only_shifts_thresholds=0,still_bad_after_full_weight_reload=0
+RB,net=SNN,test=start_while_busy,cases=10,first_run_done=10,second_run_started=0,bad_next_inference=0
+RB,net=SNN,test=early_read,cases=10,already_done_at_early_read=0,bad_next_inference=0
+RB,net=SNN,test=swap_while_running,cases=3,swap_failed=0,bad_after_swap=0
+RB,net=CNN,test=baseline,cases=50,bad=0
+RB,net=CNN,test=reset_while_running,cases=50,not_idle_after_reset=0,bad_after_reset=50,still_bad_after_rewriting_only_shifts_thresholds=0,still_bad_after_full_weight_reload=0
+RB,net=CNN,test=start_while_busy,cases=10,first_run_done=10,second_run_started=0,bad_next_inference=0
+RB,net=CNN,test=early_read,cases=10,already_done_at_early_read=0,bad_next_inference=0
+RB,net=CNN,test=swap_while_running,cases=3,swap_failed=0,bad_after_swap=0
+RB,summary,fails=0
